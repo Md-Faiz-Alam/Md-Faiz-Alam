@@ -6,11 +6,9 @@
 
 I build AI systems end to end, from data and models to tested, deployed apps, and I measure whether they actually work.
 
+<a href="https://md-faiz-alam.github.io"><img src="https://img.shields.io/badge/Portfolio-md--faiz--alam.github.io-8A6CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/alammdfaiz/"><img src="https://img.shields.io/badge/LinkedIn-alammdfaiz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mdfaiz3388@gmail.com"><img src="https://img.shields.io/badge/Email-mdfaiz3388%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<!-- PORTFOLIO: when your site is live, replace YOUR-PORTFOLIO-LINK and delete these comment markers
-<a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
--->
 
 </div>
 
@@ -97,6 +95,6 @@ I build AI systems end to end, from data and models to tested, deployed apps, an
 
 <div align="center">
 
-<sub>Open to opportunities · <a href="mailto:mdfaiz3388@gmail.com">mdfaiz3388@gmail.com</a> · <a href="https://www.linkedin.com/in/alammdfaiz/">LinkedIn</a></sub>
+<sub>Open to opportunities · <a href="https://md-faiz-alam.github.io">Portfolio</a> · <a href="mailto:mdfaiz3388@gmail.com">mdfaiz3388@gmail.com</a> · <a href="https://www.linkedin.com/in/alammdfaiz/">LinkedIn</a></sub>
 
 </div>
