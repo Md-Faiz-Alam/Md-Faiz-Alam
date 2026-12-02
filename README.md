@@ -91,7 +91,7 @@ I build AI systems end to end, from data and models to tested, deployed apps, an
 ### Currently
 
 - Preparing for AI/ML Engineer and Data Scientist roles (available from early 2027)
-- Learning AI agents and strengthening DSA and system design
+- Learning AI agents, and strengthening DSA and system design
 
 <div align="center">
 
